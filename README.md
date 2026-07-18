@@ -38,10 +38,7 @@ FitMaker/
 │   ├── style.css
 │   └── responsive.css
 │
-├── js/
-│   └── script.js
 │
-├── images/
 │
 └── README.md
 ```
