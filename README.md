@@ -24,7 +24,6 @@ FitMaker is a modern, responsive Fitness & Gym Website built using **HTML5, CSS3
 
 - HTML5
 - CSS3
-- JavaScript (Vanilla JS)
 
 ---
 Live wesite Link-https://fitness-website-hazel-rho.vercel.app/
@@ -74,7 +73,7 @@ git clone https://github.com/AvinawSingh/FitMaker.git
 
 ### Open Project
 
-Simply open **index.html** in your browser.
+Simply open Live wesite Link in your browser.
 
 or use VS Code Live Server.
 
@@ -85,27 +84,21 @@ or use VS Code Live Server.
 The website is optimized for:
 
 - Desktop (1440px)
-- Laptop (1024px)
-- Tablet (768px)
-- Mobile (480px)
+- Tablet (1024px)
+- Mobile (768px)
+
 
 ---
 
 ## 🎯 Future Improvements
 
 - Dark / Light Theme
-- BMI Calculator Integration
 - Workout Recommendation System
 - Authentication
 - Payment Gateway
 - Backend Integration
 - Dashboard
 
----
-
-## 📷 Screenshots
-
----
 
 ## 👨‍💻 Author
 
