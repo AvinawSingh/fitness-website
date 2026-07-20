@@ -83,7 +83,7 @@ The website is optimized for:
 
 - Desktop (1440px)
 - Tablet (1024px)
-- Mobile (768px)
+- Mobile (430px)
 
 
 ---
