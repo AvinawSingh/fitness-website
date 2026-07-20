@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 💪 FitMaker – Fitness & Gym Website
 
 FitMaker is a modern, responsive Fitness & Gym Website built using **HTML5, CSS3, and JavaScript**. It provides an engaging user interface for fitness enthusiasts with sections for workout plans, trainers, fitness tools, testimonials, blogs, FAQs, and community signup.
